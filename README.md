@@ -1,4 +1,14 @@
-## Hi there 👋
+## Hi There 👋
+
+😄 I'm Ethan, a CS Student based in the UK. 
+
+⚡ Im great at many languages such as Python, HTML, CSS, LuaU, and SQL. (Would you really call that a language 🤔)
+
+🌱 Im currently trying to learn C#, JS, and Java. Although im not the best at frontend work such as designing with CSS, I am in the process of learning Figma for UI design.
+
+📫 You can reach me via methods in my [Linktree](https://linktr.ee/3thanEditz).
+
+🕘 This profile seems quite blank, but as I learn and create, it will fill up! :3
 
 <!--
 **3thaneditz/3thaneditz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

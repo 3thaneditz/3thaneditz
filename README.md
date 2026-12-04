@@ -2,25 +2,15 @@
 
 😄 I'm Ethan, a CS Student based in the UK. 
 
-⚡ Im great at many languages such as Python, HTML, CSS, LuaU, and SQL. (Would you really call that a language 🤔)
-
-🌱 Im currently trying to learn C#, JS, and Java. Although im not the best at frontend work such as designing with CSS, I am in the process of learning Figma for UI design.
-
 📫 You can reach me via methods in my [Linktree](https://linktr.ee/3thanEditz).
 
 🕘 This profile seems quite blank, but as I learn and create, it will fill up! :3
 
-<!--
-**3thaneditz/3thaneditz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Languages!
+* ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) Confident 🟢
+* ![LuaU](https://img.shields.io/badge/LuaU-00A2FF?style=for-the-badge&logo=roblox&logoColor=white) Confident 🟢
+* ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) Confident 🟢
+* ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) Mostly Confident 🟠
+* ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white) Mostly Confident 🟠
+* ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=dotnet&logoColor=white) Want To Learn 📖
+* ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) Want To Learn 📖
